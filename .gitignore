@@ -1,0 +1,12 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+uploads/
+release/
+*.zip
+online-cards-*.json
+*.dump
+.DS_Store
